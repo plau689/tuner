@@ -1,0 +1,10 @@
+def xor_decrypt(ciphertext, key_char):
+    return ''.join(chr(ord(c) ^ ord(key_char)) for c in ciphertext)
+
+ciphertext = " 3r&+r'?77!:r$r1;1>+"
+key = '?'  # Ключ для расшифровки
+
+# Расшифровка
+decrypted_message = xor_decrypt(ciphertext, key)
+
+print(f'Decrypted message: {decrypted_message}')

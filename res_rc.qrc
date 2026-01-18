@@ -1,0 +1,16 @@
+<RCC>
+  <qresource prefix="icons">
+    <file>icon/pause_circle_24dp_E8EAED_FILL0_wght400_GRAD0_opsz24.svg</file>
+    <file>icon/play_circle_24dp_E8EAED_FILL0_wght400_GRAD0_opsz24.svg</file>
+    <file>icon/metronome_big.svg</file>
+    <file>icon/check_box_outline_blank_24dp_E8EAED_FILL0_wght400_GRAD0_opsz24.svg</file>
+    <file>icon/guitar_tuner.svg</file>
+    <file>icon/circle_70dp_FFFFFF_FILL0_wght400_GRAD0_opsz48.svg</file>
+    <file>icon/close_24dp_E8EAED_FILL0_wght400_GRAD0_opsz24.svg</file>
+    <file>icon/guitar.svg</file>
+    <file>icon/menu_24dp_E8EAED_FILL0_wght400_GRAD0_opsz24.svg</file>
+    <file>icon/metronome.svg</file>
+    <file>icon/remove_24dp_E8EAED_FILL0_wght400_GRAD0_opsz24.svg</file>
+    <file>icon/school.svg</file>
+  </qresource>
+</RCC>
